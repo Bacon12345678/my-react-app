@@ -2,8 +2,7 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { RouterProvider, createBrowserRouter } from "react-router-dom";
-import "./index.css";
-import { routes } from "./routes"; // ← 不要寫 /index.ts
+import { routes } from "./routes";
 
 const rootEl = document.getElementById("root");
 if (!rootEl) {

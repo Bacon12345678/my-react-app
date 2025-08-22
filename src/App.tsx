@@ -1,11 +1,11 @@
 import './App.css'
-import { Link, Outlet } from "react-router-dom";
-
 
 function App() {  
-  return <Outlet />
-  
+  return (
+    <div className="app">
+      {/* 路由內容會在這裡渲染 */}
+    </div>
+  )
 }
-
 
 export default App

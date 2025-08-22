@@ -17,6 +17,7 @@ const NavBar: React.FC = () => {
             <main>
                 <h2>歡迎來到我的成長日誌！</h2>
                 <p>這是主頁內容</p>
+                <h5>更新測試</h5>
             </main>
         </div>
     )
